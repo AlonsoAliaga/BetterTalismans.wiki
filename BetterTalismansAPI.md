@@ -1,6 +1,6 @@
-# BetterWaypointsAPI
-BetterWaypointsAPI can be used to make some checks easily.
-## `com.alonsoaliaga.betterwaypoints.api.BetterWaypointsAPI`
+# BetterTalismansAPI
+BetterTalismansAPI can be used to make some checks easily.
+## `com.alonsoaliaga.bettertalismans.api.BetterTalismansAPI`
 ### Available methods
 ### `List<String> getAvailableTalismans()`
 + Get the list of available talismans.
