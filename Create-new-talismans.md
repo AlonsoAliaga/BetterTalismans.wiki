@@ -1,5 +1,10 @@
 # ⚠️ Some feature are available since 0.7-BETA ⚠️
 ### ❗❗❗❗ Make sure you read the whole configuration file before creating talismans! ❗❗❗❗
+
+> [!IMPORTANT]
+> Test our new talisman generator powered by Gemini using AI 💡\
+> [https://alonsoaliaga.com/BetterTalismans-Generator](https://alonsoaliaga.com/BetterTalismans-Generator)
+
 ```yaml
 #TEST ALL TALISMANS BEFORE ALLOWING PLAYERS TO CRAFT THEM TO MAKE SURE THEY WORK AS YOU WANT.
 #REMEMBER YOU CAN CREATE AS MANY TALISMANS AS YOU WANT. HOWEVER IF MODIFIERS ARE NOT AVAILABLE IN YOUR VERSION, THEY WONT WORK.
