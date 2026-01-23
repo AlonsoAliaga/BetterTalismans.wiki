@@ -48,11 +48,26 @@
 `WATER_MOVEMENT_EFFICIENCY` ➡️ Double - Efficiency of movement in water (higher means faster swimming).\
 
 **Starting from version 1.21** 🌀\
-`CAMERA_DISTANCE` ➡️ Double - Distance of the third-person camera from the player (higher values increase camera distance).\
+`CAMERA_DISTANCE` ➡️ Double - Distance of the third-person camera from the player (higher values increase camera distance).
 
 # Available slots
+`MAIN_HAND` ➡️ When equipped in main hand.\
+`OFF_HAND` ➡️ When equipped in off hand.\
+`HEAD` ➡️ When equipped in helmet slot.\
+`CHEST` ➡️ When equipped in chestplate slot.\
+`LEGS` ➡️ When equipped in leggins slot\
+`FEET` ➡️ When equipped in boots slot.
+
+> [!WARNING]
+> Slots are available since `1.9`, they won't work in older versions.
 
 # Available operations
+`ADD_VALUE` ➡️ Adds the value to the current base.\
+`ADD_MULTIPLIER_BASE` ➡️ Multiplies the player base attribute.\
+`ADD_MULTIPLIER_TOTAL` ➡️ Multiplies the player total current attribute.
+
+> [!NOTE]
+> The most usual is `ADD_VALUE` as it's what all vanilla armor and weapons use by default.
 
 # Example of a talisman
 ```yaml
