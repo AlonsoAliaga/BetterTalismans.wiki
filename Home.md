@@ -1,4 +1,4 @@
-![Logo](https://i.imgur.com/g46r0Y0.png)
+![Logo](https://i.imgur.com/7KgJXOH.png)
 
 # BetterTalismans
 This plugin adds "new items" known as "Talismans" to the game to boost your players.\
